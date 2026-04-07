@@ -1,1 +1,7 @@
-<div class="iframes" id="{{ iframeId | safe }}">{{ iframeSrc | safe }}</div>
+<div class="iframes" id="{{ iframeId | safe }}">
+        <div id="iframe-counter" class="iframe-counter">({{ currentIframe }}/{{ totalIframes }})</div>
+        {{ iframeHtml | safe }}
+        <div id="iframe-legend" class="iframe-legend">
+                {{ iframeLegend | safe }}
+        </div>
+</div>
